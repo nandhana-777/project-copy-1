@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}About | SolarForecast Pro{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Our Vision</h1>
+    <p>SolarForecast Pro is at the forefront of renewable energy technology, providing precision analytics for the
+        modern solar power grid.</p>
+</div>
+
+<div class="glass-card">
+    <div class="about-grid">
+        <div class="content">
+            <h2 style="margin-bottom: 1.5rem; font-size: 2rem;">Intelligent Power Prediction</h2>
+            <p style="margin-bottom: 1.5rem; color: var(--text-muted);">Founded in 2024, our mission is to empower solar
+                plant operators with accurate, real-time data to optimize energy distribution and reduce grid
+                instability.</p>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">Our proprietary machine learning models analyze
+                complex weather patterns, module thermodynamics, and historical performance to deliver industry-leading
+                prediction accuracy within a 15-minute window.</p>
+
+            <div class="stat-grid">
+                <div class="stat-item">
+                    <h3>99.4%</h3>
+                    <p>Model Accuracy</p>
+                </div>
+                <div class="stat-item">
+                    <h3>
+                        < 15ms</h3>
+                            <p>Latencey</p>
+                </div>
+            </div>
+        </div>
+        <div class="visual"
+            style="background: rgba(14, 165, 233, 0.05); border-radius: 20px; height: 100%; display: flex; align-items: center; justify-content: center;">
+            <i class="fas fa-microchip" style="font-size: 8rem; color: var(--primary); opacity: 0.5;"></i>
+        </div>
+    </div>
+</div>
+{% endblock %}

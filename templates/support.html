@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Support | SolarForecast Pro{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Global Support</h1>
+    <p>Our technical team is available 24/7 to assist with integration, model calibration, and troubleshooting.</p>
+</div>
+
+<div class="contact-container">
+    <div class="glass-card">
+        <h2 style="margin-bottom: 2rem; text-align: center;">Technical Inquiry</h2>
+        <form style="display: grid; gap: 1.25rem;">
+            <div class="inputs-grid">
+                <div class="input-wrapper">
+                    <label>Full Name</label>
+                    <input type="text" class="premium-input" placeholder="Enter your name">
+                </div>
+                <div class="input-wrapper">
+                    <label>Corporate Email</label>
+                    <input type="email" class="premium-input" placeholder="name@company.com">
+                </div>
+            </div>
+            <div class="input-wrapper">
+                <label>Subject</label>
+                <input type="text" class="premium-input" placeholder="e.g., API Integration">
+            </div>
+            <div class="input-wrapper">
+                <label>Message</label>
+                <textarea class="premium-input" style="min-height: 150px; resize: none;"
+                    placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="button" class="btn-generate">
+                <i class="fas fa-paper-plane"></i>
+                <span>Send Inquiry</span>
+            </button>
+        </form>
+    </div>
+
+    <div class="faq-section">
+        <h3 style="margin-bottom: 2rem; color: var(--primary);">Frequently Asked Questions</h3>
+        <div class="faq-item">
+            <h4>How frequent are the forecasts?</h4>
+            <p>The standard model generates forecasts for every 15-minute interval, though API consumers can request
+                custom rolling windows.</p>
+        </div>
+        <div class="faq-item">
+            <h4>What variables are required?</h4>
+            <p>Our model requires ambient temperature, module temperature, and local irradiation as primary inputs.</p>
+        </div>
+        <div class="faq-item">
+            <h4>Can I integrate this with SCADA?</h4>
+            <p>Yes, SolarForecast Pro provides a RESTful API and Webhook suite for seamless SCADA and ERP integration.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
